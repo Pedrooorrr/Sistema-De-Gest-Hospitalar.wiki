@@ -43,3 +43,15 @@ Scrum: Sprints semanais com entregas incrementais.
 
 
 
+## Resumo
+### Elemento   |   Detalhes
+
+
+O quê? | >Software para gestão de prontuários, agendamentos e medicamentos.
+Para quem? | >Médicos, pacientes, administradores, TI.
+Para quê? | >Eliminar papel, aumentar eficiência, garantir segurança e LGPD.
+Como? | >Tecnologias modernas (web/mobile), autenticação segura, metodologia ágil.
+
+
+
+
