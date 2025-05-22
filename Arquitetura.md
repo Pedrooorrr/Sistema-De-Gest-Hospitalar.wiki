@@ -87,8 +87,6 @@ Cloud: Hospedagem em AWS/Azure (com redundância)
 
 * * Sentry (erros em tempo real)
 
-## Segurança e Conformidade
-
 
 ## Escalabilidade
 **Horizontal:** Microsserviços permitem escalar apenas módulos críticos (ex: agendamentos em picos).
