@@ -83,9 +83,9 @@ Cloud: Hospedagem em AWS/Azure (com redundância)
 
 * **Monitoramento:**
 
-* New Relic (performance)
+* * New Relic (performance)
 
-* Sentry (erros em tempo real)
+* * Sentry (erros em tempo real)
 
 ## Segurança e Conformidade
 
