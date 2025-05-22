@@ -12,6 +12,7 @@
 * Quando ele busca pelo paciente pelo nome ou ID
 * Então o sistema exibe o prontuário completo
 * E registra no log de acesso a consulta
+
 **Cenário 2: Tentativa de acesso não autorizado**
 * Dado que um funcionário não autorizado tenta acessar um prontuário
 * Quando ele insere o ID do paciente
