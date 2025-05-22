@@ -3,8 +3,11 @@
 
 ## 1. Prontuário Eletrônico do Paciente
 **Sendo:** Médico sendo responsável por realizar os prontuários com seus pacientes.
+
 **Posso:** Acessar e atualizar o prontuário eletrônico do paciente
+
 **Para:** Possa registrar diagnósticos, prescrições e histórico de atendimentos de forma segura e eficiente.
+
 ### Cenários BDD (Prontuário Eletrônico)
 **Cenário 1: Acesso ao prontuário por médico autorizado**
 * Dado que um médico está logado no sistema com credenciais válidas
@@ -22,8 +25,11 @@
 
 ## 2. Agendamento de Consultas
 **Sendo:** Recepcionista
+
 **Posso:** Agendar, remarcar e cancelar consultas
+
 **Para:** Os pacientes tenham horários organizados e os médicos saibam sua agenda diária.
+
 **Cenários BDD (Agendamento)**
 * Cenário 1: Agendamento de consulta com sucesso
 * Dado que a recepcionista seleciona um médico disponível
