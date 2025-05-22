@@ -30,8 +30,8 @@
 
 **Para:** Os pacientes tenham horários organizados e os médicos saibam sua agenda diária.
 
-**Cenários BDD (Agendamento)**
-* Cenário 1: Agendamento de consulta com sucesso;
+### Cenários BDD (Agendamento)
+**Cenário 1: Agendamento de consulta com sucesso;**
 * Dado que a recepcionista seleciona um médico disponível;
 * E verifica os horários livres;
 * Quando ela insere os dados do paciente e confirma;
