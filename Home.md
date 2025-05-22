@@ -43,6 +43,8 @@ Scrum: Sprints semanais com entregas incrementais.
 
 
 
+***
+
 ## Resumo
 ### Elemento   |   Detalhes
 
