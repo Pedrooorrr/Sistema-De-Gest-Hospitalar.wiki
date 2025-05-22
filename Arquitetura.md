@@ -90,4 +90,7 @@ Cloud: Hospedagem em AWS/Azure (com redundância)
 ## Segurança e Conformidade
 
 
-## Infraestrutura e DevOps
+## Escalabilidade
+**Horizontal:** Microsserviços permitem escalar apenas módulos críticos (ex: agendamentos em picos).
+
+**Vertical:** Bancos de dados replicados para alta disponibilidade.
