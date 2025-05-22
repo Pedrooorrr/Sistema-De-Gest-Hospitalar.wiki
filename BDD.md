@@ -49,36 +49,37 @@
 **Sendo:** Enfermeiro
 **Posso:** Registrar a administração de medicamentos
 **Para:** O histórico de medicação do paciente seja preciso e evite erros.
-Cenários BDD (Medicamentos)
-Cenário 1: Registro de medicação administrada
-Dado que o enfermeiro acessa o prontuário do paciente
-E seleciona o medicamento prescrito
-Quando ele registra a dose e horário de administração
-Então o sistema atualiza o histórico do paciente
-E gera um alerta se houver interação medicamentosa
+### Cenários BDD (Medicamentos)
+**Cenário 1: Registro de medicação administrada**
+* Dado que o enfermeiro acessa o prontuário do paciente
+* E seleciona o medicamento prescrito
+* Quando ele registra a dose e horário de administração
+* Então o sistema atualiza o histórico do paciente
+* E gera um alerta se houver interação medicamentosa
 
-Cenário 2: Tentativa de administrar medicamento não prescrito
-Dado que o enfermeiro tenta registrar um remédio não autorizado
-Quando ele seleciona um medicamento fora da prescrição
-Então o sistema bloqueia a ação
-E solicita confirmação do médico
+**Cenário 2: Tentativa de administrar medicamento não prescrito**
+* Dado que o enfermeiro tenta registrar um remédio não autorizado
+* Quando ele seleciona um medicamento fora da prescrição
+* Então o sistema bloqueia a ação
+* E solicita confirmação do médico
 
 
 ## 4. Segurança e Privacidade de Dados
-Sendo: Administrador do Sistema
-Posso: Garantir que apenas usuários autorizados acessem informações sensíveis
-Para: O hospital esteja em conformidade com a LGPD.
-Cenários BDD (Segurança)
-Cenário 1: Autenticação com dois fatores (2FA)
-Dado que um médico tenta acessar o sistema
-Quando ele insere login e senha corretos
-Então o sistema envia um código de verificação por SMS/e-mail
-E só libera o acesso após a confirmação
-Cenário 2: Criptografia de dados sensíveis
-Dado que um prontuário é salvo no banco de dados
-Quando um invasor tenta acessar os dados brutos
-Então as informações aparecem criptografadas
-E só podem ser lidas com a chave de descriptografia
+**Sendo:** Administrador do Sistema
+**Posso:** Garantir que apenas usuários autorizados acessem informações sensíveis
+**Para:** O hospital esteja em conformidade com a LGPD.
+### Cenários BDD (Segurança)
+**Cenário 1: Autenticação com dois fatores (2FA)**
+* Dado que um médico tenta acessar o sistema
+* Quando ele insere login e senha corretos
+* Então o sistema envia um código de verificação por SMS/e-mail
+* E só libera o acesso após a confirmação
+
+**Cenário 2: Criptografia de dados sensíveis**
+* Dado que um prontuário é salvo no banco de dados
+* Quando um invasor tenta acessar os dados brutos
+* Então as informações aparecem criptografadas
+* E só podem ser lidas com a chave de descriptografia
 
 
 
