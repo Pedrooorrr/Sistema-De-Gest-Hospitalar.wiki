@@ -1,10 +1,12 @@
 # Arquitetura do Sistema de Gestão Hospitalar
-O sistema seguirá uma arquitetura em camadas, com microsserviços para escalabilidade e segurança robusta para dados sensíveis. Abaixo está a estrutura detalhada:
+O sistema seguirá uma arquitetura em camadas, com microsserviços para escalabilidade e segurança robusta para dados sensíveis.
 
 ## Visão Geral da Arquitetura
-Padrão: MVC (Model-View-Controller) + Microsserviços
-Tipo: Web e Mobile (Responsivo)
-Cloud: Hospedagem em AWS/Azure (com redundância)
+**Padrão:** MVC (Model-View-Controller) + Microsserviços
+
+**Tipo:** Web e Mobile (Responsivo)
+
+**Cloud:** Hospedagem em AWS/Azure (com redundância)
 
 ## Componentes Principais
 
